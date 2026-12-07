@@ -4,7 +4,7 @@ import { CONFIG } from './config.js';
 export function createShip(scene) {
   const ship = new THREE.Group();
   scene.add(ship);
-
+  console.log('Ship created');
   const red = new THREE.MeshStandardMaterial({
     color: 0xb92535, roughness: 0.32, metalness: 0.25
   });
