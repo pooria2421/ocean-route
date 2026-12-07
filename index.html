@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#071b32" />
+  <title>Ocean Route</title>
+</head>
+<body>
+  <div id="hud">
+    <div class="panel">
+      <div class="label">DISTANCE</div>
+      <div class="value"><span id="distance">0</span> m</div>
+    </div>
+    <div class="panel">
+      <div class="label">COINS</div>
+      <div class="value">🪙 <span id="coins">0</span></div>
+    </div>
+  </div>
+
+  <div id="boostPanel">
+    <div class="label">NITRO ENERGY · SPACE</div>
+    <div id="boostBar"><div id="boostFill"></div></div>
+  </div>
+
+  <div id="help">WASD / ARROWS — MOVE &nbsp; | &nbsp; SPACE — NITRO BOOST</div>
+
+  <div id="touch">
+    <button id="left" aria-label="Move left">←</button>
+    <button id="right" aria-label="Move right">→</button>
+  </div>
+
+  <div id="overlay">
+    <div class="modal">
+      <h1 id="title">Ocean Route</h1>
+      <p id="description">
+        Explore the endless ocean, avoid rocks, collect gold
+        and use nitro to escape dangerous situations.
+      </p>
+      <button id="start">START GAME</button>
+    </div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
